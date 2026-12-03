@@ -7,10 +7,10 @@ steps:
   args: ['lint']
 - name: node:24
   entrypoint: 'yarn'
-  args: ['test']
+  args: ['build']
 - name: node:24
   entrypoint: 'yarn'
-  args: ['build']
+  args: ['test']
 - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
   entrypoint: 'bash'
   args: ['-c', 'gcloud config set app/cloud_build_timeout 1600 && gcloud app deploy --version=main']

@@ -4,3 +4,7 @@ updates:
   directory: "/"
   schedule:
     interval: daily
+  ignore:
+  # Version 0.4.0 and later require ESM. The bot's runtime output is CommonJS.
+  - dependency-name: string-argv
+    versions: [">=0.4.0"]
