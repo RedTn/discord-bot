@@ -256,10 +256,10 @@
     "@eslint/core" "^0.17.0"
     levn "^0.4.1"
 
-"@google-cloud/secret-manager@^8.0.0":
-  version "8.0.0"
-  resolved "https://registry.yarnpkg.com/@google-cloud/secret-manager/-/secret-manager-8.0.0.tgz#85f81ea6022ed098d656ed29c58b0e1d49b84410"
-  integrity sha512-RUvUiFBuhsNvK8Mj9Mo116rLB3TsS+8r+LufOWiFvyF8r4A8m/l5Tx5+8PcfL4OTrHjGdCBdcERsvuDFGD/pMw==
+"@google-cloud/secret-manager@^8.1.0":
+  version "8.1.0"
+  resolved "https://registry.yarnpkg.com/@google-cloud/secret-manager/-/secret-manager-8.1.0.tgz#973302aa6311456e8d74a5ac6a8e7009aa90c973"
+  integrity sha512-Dj2UavGJqJr5bnaWmIEu/fZMNxe7rt3s8KHPFxUaEuox/TtWaV/8Yo5R54eiQ7m1uSn/HBt+eJybXnKlTEq+jA==
   dependencies:
     google-gax "^6.5.0"
 
