@@ -15,7 +15,7 @@
     "test": "TS_NODE_PROJECT=tsconfig.node.json node -r tsconfig-paths/register -e \"require('./lib/commands.js')\""
   },
   "dependencies": {
-    "@google-cloud/secret-manager": "^8.0.0",
+    "@google-cloud/secret-manager": "^8.1.1",
     "@reduxjs/toolkit": "^2.16.0",
     "axios": "^1.22.0",
     "config": "^5.0.1",
