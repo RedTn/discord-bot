@@ -411,17 +411,17 @@
   resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.1.tgz#eaee5900122c110a3dbcb728c0597014a2621774"
   integrity sha512-oOAWABowe8EAbMyWKM0tYDKi8Yaox52D+HWZhAIJqQXbqe0xI/GV7FhLWqlEKreMkfDjshR5FKgi3mnle0h6Eg==
 
-"@reduxjs/toolkit@^2.16.0":
-  version "2.16.0"
-  resolved "https://registry.yarnpkg.com/@reduxjs/toolkit/-/toolkit-2.16.0.tgz#472e9df8f08db9767504ba91cea7a394d384443c"
-  integrity sha512-MZAZNNvsNJrMttw/+rfBhay3+/zxPZNmuK/lFmahE+SAJTemxW643i+USptYg69guUohrtUu/4/XXbocOxVFIA==
+"@reduxjs/toolkit@^2.17.0":
+  version "2.17.0"
+  resolved "https://registry.yarnpkg.com/@reduxjs/toolkit/-/toolkit-2.17.0.tgz#3638df4fdf0987f5ad939e2df9f89ac8e4e8f79b"
+  integrity sha512-PWbbzfO/n9O0Jjj0OYT9+T9ICQ2tRoKFOV4kxBBYsvmbeiSLeFGcoJSPzZ6SEhoBcSKmZkXyaMpDZm4oKb7g3w==
   dependencies:
     "@standard-schema/spec" "^1.0.0"
     "@standard-schema/utils" "^0.3.0"
-    immer "^11.2.14"
+    immer "^11.2.26"
     redux "^5.0.1"
     redux-thunk "^3.1.0"
-    reselect "^5.1.0"
+    reselect "^5.4.0"
 
 "@rtsao/scc@^1.1.0":
   version "1.1.0"
@@ -2846,10 +2846,10 @@ ignore@^7.0.5:
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.5.tgz#4cb5f6cd7d4c7ab0365738c7aea888baa6d7efd9"
   integrity sha512-Hs59xBNfUIunMFgWAbGX5cq6893IbWg4KnrjbYwX3tx0ztorVgTDA6B2sxf8ejHJ4wz8BqGUMYlnzNBer5NvGg==
 
-immer@^11.2.14:
-  version "11.2.14"
-  resolved "https://registry.yarnpkg.com/immer/-/immer-11.2.14.tgz#4b93be37dc879e59c1cb274a701b2cf2ebc31491"
-  integrity sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==
+immer@^11.2.26:
+  version "11.2.26"
+  resolved "https://registry.yarnpkg.com/immer/-/immer-11.2.26.tgz#30191cec384eec78ecffdfbd483bfcf593b1099d"
+  integrity sha512-NHZ1azJ8XTJY0eShnZuSFlvWY+jwtmpx1J69sXHssT9Fl9teTT1en/Majtd/2Ya6JlQwdlwBgKXECybMjgPdqw==
 
 import-fresh@^3.2.1:
   version "3.2.2"
@@ -4058,10 +4058,10 @@ require-package-name@^2.0.1:
   resolved "https://registry.yarnpkg.com/require-package-name/-/require-package-name-2.0.1.tgz#c11e97276b65b8e2923f75dabf5fb2ef0c3841b9"
   integrity sha1-wR6XJ2tluOKSP3Xav1+y7ww4Qbk=
 
-reselect@^5.1.0:
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/reselect/-/reselect-5.1.0.tgz#c479139ab9dd91be4d9c764a7f3868210ef8cd21"
-  integrity sha512-aw7jcGLDpSgNDyWBQLv2cedml85qd95/iszJjN988zX1t7AVRJi19d9kto5+W7oCfQ94gyo40dVbT6g2k4/kXg==
+reselect@^5.4.0:
+  version "5.4.0"
+  resolved "https://registry.yarnpkg.com/reselect/-/reselect-5.4.0.tgz#b3775a25e4c4793a418e5f45e624d8a85874f15a"
+  integrity sha512-ctMQkknXkJENJBshtyFPQ649/icfW2AwdPI5yKPUaRXeCgjm0a+TSfVv+KCin5BrvMp6j58VCnfU4gDXiFEQEQ==
 
 resolve-dir@^1.0.0, resolve-dir@^1.0.1:
   version "1.0.1"
